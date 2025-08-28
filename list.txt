@@ -1,2 +1,8 @@
 banana
 appleas
+
+Meat
+
+Dairy
+
+Pets
