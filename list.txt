@@ -2,7 +2,10 @@ banana
 appleas
 
 Meat
+Sausages
+Lamp
 
 Dairy
 
 Pets
+
