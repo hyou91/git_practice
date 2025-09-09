@@ -6,6 +6,11 @@ Sausages
 Lamp
 
 Dairy
+Milk
+Eggs
+Yougher
+Butter
+Chesse
 
 Pets
 
