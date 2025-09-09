@@ -4,6 +4,7 @@ appleas
 Meat
 Sausages
 Lamp
+Checken
 
 Dairy
 
